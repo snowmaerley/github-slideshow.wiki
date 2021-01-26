@@ -7,10 +7,30 @@
 ![image](snowmaerley)
 _Snow Maerley_
 
-She's also a _legal person_ with _the legal status_ of a _company_ full of: **THE DESIGNER** _Industrial company_, **CRATOS** _Construction company_, **FBS** _Commercial establishment_, **POG** _Production label_, **WDF** _Foundation_, **FCAFIS** _Association_, **SAINTE ALLIANCE**, **INFOS GNOSE** _Média_ and **SNOW MAERLEY** _**TV**_
+She's also a _legal person_ with _the legal status_ of a _company_ full of: 
 
 ![image](snowmaerley)
 _Snow Maerley Compagny_
+
+1. **THE DESIGNER** _Industrial company_
+
+2. **CRATOS** _Construction company_
+
+3. **FBS** _Commercial establishment_
+
+4. **POG** _Production label_
+
+5. **WDF** _Foundation_
+
+6. **FCAFIS** _Association_
+
+7. **SAINTE ALLIANCE**
+
+8. **INFOS GNOSE** _Média_
+
+9. **SNOW MAERLEY** _**TV**_
+
+***
 
 For more info, please visit our website www.snowmaerley.com
 
@@ -28,9 +48,9 @@ _Who's Snow Maerley ?_
 Snow Maerley = business https://web.facebook.com/snow.maerley.359/ and social https://web.facebook.com/snow.maerley.90
 Snow Maerley legend = an account https://web.facebook.com/snow.maerley.7 and a page https://web.facebook.com/Snow-Maerley-102701325169744
 
-* **C.R.A.T.O.S** `_Construction & Realizen Architecture & Technic to Organise the Space_` https://web.facebook.com/Construction-and-Realizen-Architecture-and-Technic-to-Organise-the-Space-102510848482792
+* **C.R.A.T.O.S** `__Construction & Realizen Architecture & Technic to Organise the Space__` https://web.facebook.com/Construction-and-Realizen-Architecture-and-Technic-to-Organise-the-Space-102510848482792
 
-* the **DESIGNER** `_Compagny_` https://web.facebook.com/Construction-and-Realizen-Architecture-and-Technic-to-Organise-the-Space-102510848482792
+* the **DESIGNER** `__Compagny__` https://web.facebook.com/The-Designer-Compagny-100141765395323
 
 > ### [Youtube](www.youtube.com)
 www.youtube.com/SnowMaerley and our Online TV channel www.youtube.com/SnowMaerleyTV
